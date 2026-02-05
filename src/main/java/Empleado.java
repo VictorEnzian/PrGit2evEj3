@@ -12,4 +12,8 @@ public class Empleado {
     public void incrementarEdad(){
         edad += 1;
     }
+
+    public void incrementarSueldo(int porcentajeIncremento){
+        this.sueldo += sueldo*(1+porcentajeIncremento/100.0);
+    }
 }
